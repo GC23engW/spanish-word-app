@@ -1,0 +1,23 @@
+export const words = [
+  { id: 1, es: "cine", zh: "电影院" },
+  { id: 2, es: "teatro", zh: "剧院" },
+  { id: 3, es: "música", zh: "音乐" },
+  { id: 4, es: "película", zh: "电影" },
+  { id: 5, es: "foto", zh: "照片" },
+  { id: 6, es: "museo", zh: "博物馆" },
+  { id: 7, es: "escuela", zh: "学校" },
+  { id: 8, es: "colegio", zh: "学院" },
+  { id: 9, es: "primavera", zh: "春天" },
+  { id: 10, es: "verano", zh: "夏天" },
+
+  { id: 11, es: "otoño", zh: "秋天" },
+  { id: 12, es: "invierno", zh: "冬天" },
+  { id: 13, es: "llover", zh: "下雨" },
+  { id: 14, es: "nevar", zh: "下雪" },
+  { id: 15, es: "frío", zh: "寒冷" },
+  { id: 16, es: "calor", zh: "炎热" },
+  { id: 17, es: "sol", zh: "阳光" },
+  { id: 18, es: "viento", zh: "风" },
+  { id: 19, es: "buen tiempo", zh: "好天气" },
+  { id: 20, es: "mal tiempo", zh: "坏天气" },
+];
